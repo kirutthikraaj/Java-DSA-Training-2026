@@ -11,4 +11,16 @@ Daily Java DSA and LeetCode practice during college training
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0206-reverse-linked-list](https://github.com/kirutthikraaj/Java-DSA-Training-2026/tree/main/0206-reverse-linked-list/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/kirutthikraaj/Java-DSA-Training-2026/tree/main/0412-fizz-buzz/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/kirutthikraaj/Java-DSA-Training-2026/tree/main/0412-fizz-buzz/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/kirutthikraaj/Java-DSA-Training-2026/tree/main/0412-fizz-buzz/) | Easy |
 <!---LeetCode Topics End-->
