@@ -26,8 +26,13 @@ Daily Java DSA and LeetCode practice during college training
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/kirutthikraaj/Java-DSA-Training-2026/tree/main/0412-fizz-buzz/) | Easy |
+| [1929-concatenation-of-array](https://github.com/kirutthikraaj/Java-DSA-Training-2026/tree/main/1929-concatenation-of-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/kirutthikraaj/Java-DSA-Training-2026/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1929-concatenation-of-array](https://github.com/kirutthikraaj/Java-DSA-Training-2026/tree/main/1929-concatenation-of-array/) | Easy |
 <!---LeetCode Topics End-->
